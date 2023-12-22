@@ -28,3 +28,6 @@
 [submodule "keyboards/keychron/q60/ansi/keymaps/via/qmk-vim"]
 	path = keyboards/keychron/q60/ansi/keymaps/via/qmk-vim
 	url = https://github.com/andrewjrae/qmk-vim.git
+[submodule "keyboards/dztech/tofu60/keymaps/via/qmk-vim"]
+	path = keyboards/dztech/tofu60/keymaps/via/qmk-vim
+	url = https://github.com/andrewjrae/qmk-vim.git
