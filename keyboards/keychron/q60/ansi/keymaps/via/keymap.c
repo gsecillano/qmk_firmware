@@ -18,27 +18,27 @@
 #include "qmk-vim/src/vim.h"
 
 // clang-format off
-// const key_override_t left_key_override = ko_make_basic(MOD_MASK_CTRL, KC_H, KC_LEFT);
-// const key_override_t down_key_override = ko_make_basic(MOD_MASK_CTRL, KC_J, KC_DOWN);
-// const key_override_t up_key_override = ko_make_basic(MOD_MASK_CTRL, KC_K, KC_UP);
-// const key_override_t right_key_override = ko_make_basic(MOD_MASK_CTRL, KC_L, KC_RIGHT);
-// const key_override_t left_key_override_c = ko_make_basic(MOD_MASK_CTRL, KC_N, KC_LEFT);
-// const key_override_t down_key_override_c = ko_make_basic(MOD_MASK_CTRL, KC_E, KC_DOWN);
-// const key_override_t up_key_override_c = ko_make_basic(MOD_MASK_CTRL, KC_I, KC_UP);
-// const key_override_t right_key_override_c = ko_make_basic(MOD_MASK_CTRL, KC_O, KC_RIGHT);
+const key_override_t left_key_override = ko_make_basic(MOD_MASK_CTRL, KC_H, KC_LEFT);
+const key_override_t down_key_override = ko_make_basic(MOD_MASK_CTRL, KC_J, KC_DOWN);
+const key_override_t up_key_override = ko_make_basic(MOD_MASK_CTRL, KC_K, KC_UP);
+const key_override_t right_key_override = ko_make_basic(MOD_MASK_CTRL, KC_L, KC_RIGHT);
+const key_override_t left_key_override_c = ko_make_basic(MOD_MASK_CTRL, KC_N, KC_LEFT);
+const key_override_t down_key_override_c = ko_make_basic(MOD_MASK_CTRL, KC_E, KC_DOWN);
+const key_override_t up_key_override_c = ko_make_basic(MOD_MASK_CTRL, KC_I, KC_UP);
+const key_override_t right_key_override_c = ko_make_basic(MOD_MASK_CTRL, KC_O, KC_RIGHT);
 
-// // This globally defines all key overrides to be used
-// const key_override_t **key_overrides = (const key_override_t *[]){
-//     &left_key_override,
-//     &down_key_override,
-//     &up_key_override,
-//     &right_key_override,
-//     &left_key_override_c,
-//     &down_key_override_c,
-//     &up_key_override_c,
-//     &right_key_override_c,
-//     NULL // Null terminate the array of overrides!
-// };
+// This globally defines all key overrides to be used
+const key_override_t **key_overrides = (const key_override_t *[]){
+    &left_key_override,
+    &down_key_override,
+    &up_key_override,
+    &right_key_override,
+    &left_key_override_c,
+    &down_key_override_c,
+    &up_key_override_c,
+    &right_key_override_c,
+    NULL // Null terminate the array of overrides!
+};
 
 enum layers {
     MAC_BASE,
