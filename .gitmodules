@@ -31,3 +31,6 @@
 [submodule "keyboards/dztech/tofu60/keymaps/via/qmk-vim"]
 	path = keyboards/dztech/tofu60/keymaps/via/qmk-vim
 	url = https://github.com/andrewjrae/qmk-vim.git
+[submodule "keyboards/neo/neo65_wired_for_trimode/keymaps/via/qmk-vim"]
+	path = keyboards/neo/neo65_wired_for_trimode/keymaps/via/qmk-vim
+	url = https://github.com/andrewjrae/qmk-vim.git
